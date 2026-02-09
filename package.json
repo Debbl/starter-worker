@@ -1,23 +1,38 @@
 {
   "name": "starter-worker",
+  "type": "module",
   "version": "0.0.0",
-  "description": "",
-  "main": "index.js",
+  "packageManager": "pnpm@10.28.2",
+  "description": "starter-worker",
+  "author": "Brendan Dash <me@aiwan.run> (https://aiwan.run)",
+  "license": "MIT",
+  "homepage": "https://github.com/Debbl/starter-worker#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Debbl/starter-worker.git"
+  },
+  "bugs": "https://github.com/Debbl/starter-worker/issues",
+  "keywords": [
+    "cloudflare",
+    "worker"
+  ],
+  "main": "src/index.ts",
   "scripts": {
     "postinstall": "pnpm generate-types",
     "dev": "wrangler dev",
     "build": "wrangler build",
+    "test": "echo 'No tests specified'",
     "generate-types": "wrangler types",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prepare": "simple-git-hooks"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.28.2",
   "devDependencies": {
     "@debbl/eslint-config": "^3.15.2",
     "@types/node": "^25.2.2",
     "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.1.8",
     "typescript": "^5.9.3",
     "wrangler": "^4.63.0"
   },
